@@ -1,0 +1,11 @@
+Progress log — Custom Connections
+
+2026-11-30
+- Scaffolded Vite + React + TypeScript project in repo root
+- Installed react-router-dom
+- Built Connections clone: 16-word grid, 4 groups, 4 mistakes, shuffle/deselect/submit, one-away / already-guessed feedback
+- Added Create Connection flow (4 difficulty-colored categories)
+- Puzzle data XOR-masked + base64url-encoded into shareable hash URL (#/play/:code)
+- Routes: home, create, play; sample puzzle on home
+- Softened UI away from mechanical look: Fraunces/Manrope, light mist palette, pill buttons, pastel category colors
+- Uplifted motion: page enter, staggered tile entrance, select pop, celebrate pulse before solve reveal, wrong-guess shake+flash, breathing/spend mistake dots, toast spring, share-box enter, reduced-motion support
