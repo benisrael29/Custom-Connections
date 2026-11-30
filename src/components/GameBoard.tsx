@@ -91,7 +91,7 @@ export function GameBoard({ puzzle }: Props) {
               onClick={deselectAll}
               disabled={busy || selected.length === 0}
             >
-              Deselect
+              Deselect all
             </button>
             <button
               type="button"
@@ -108,12 +108,12 @@ export function GameBoard({ puzzle }: Props) {
       {status !== 'playing' && (
         <div className={`game__end game__end--${status}`}>
           <p className="game__end-title">
-            {status === 'won' ? 'Nice work!' : 'So close.'}
+            {status === 'won' ? 'Congratulations!' : 'Next Time'}
           </p>
           <p className="game__end-copy">
             {status === 'won'
-              ? 'You found every group.'
-              : 'The remaining groups have been revealed.'}
+              ? 'You found all the groups.'
+              : 'Better luck next time.'}
           </p>
           <div className="game__controls">
             <Link to="/create" className="btn btn--primary">

@@ -106,9 +106,9 @@ export function Create() {
         <Link to="/" className="back-link">
           ← Home
         </Link>
-        <h1 className="page-title">Create Connection</h1>
+        <h1 className="page-title">Create</h1>
         <p className="page-copy">
-          Fill four groups. Yellow is easiest, purple is hardest.
+          Four groups of four. Yellow is easiest; purple is trickiest.
         </p>
       </header>
 

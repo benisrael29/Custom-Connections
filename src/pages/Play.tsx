@@ -15,7 +15,7 @@ export function Play() {
           </Link>
           <h1 className="page-title">Broken link</h1>
           <p className="page-copy">
-            This URL doesn&apos;t contain a valid masked puzzle.
+            This URL doesn&apos;t contain a valid puzzle.
           </p>
         </header>
         <div className="game__controls">
@@ -34,9 +34,7 @@ export function Play() {
           ← Home
         </Link>
         <h1 className="page-title">Connections</h1>
-        <p className="page-copy">
-          Create four groups of four. You get four mistakes.
-        </p>
+        <p className="page-copy">Create four groups of four!</p>
       </header>
       <GameBoard puzzle={puzzle} />
       <p className="play__create-hint">

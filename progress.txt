@@ -7,5 +7,4 @@ Progress log — Custom Connections
 - Added Create Connection flow (4 difficulty-colored categories)
 - Puzzle data XOR-masked + base64url-encoded into shareable hash URL (#/play/:code)
 - Routes: home, create, play; sample puzzle on home
-- Softened UI away from mechanical look: Fraunces/Manrope, light mist palette, pill buttons, pastel category colors
-- Uplifted motion: page enter, staggered tile entrance, select pop, celebrate pulse before solve reveal, wrong-guess shake+flash, breathing/spend mistake dots, toast spring, share-box enter, reduced-motion support
+- Softened UI, then restyled to match NYT Connections: white canvas, #efefe6 tiles, #5a594e selection, yellow/green/blue/purple solved rows, Libre Franklin + Source Serif, black outlined pill buttons, Mistakes Remaining dots, flat editorial layout with restrained motion

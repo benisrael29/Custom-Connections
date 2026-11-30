@@ -37,8 +37,8 @@ export function Home() {
         <p className="brand-mark">Custom</p>
         <h1 className="brand-title">Connections</h1>
         <p className="brand-tag">
-          Build a four-group word puzzle, tuck it into a link, and send it to a
-          friend.
+          Group words that share a common thread — then send your own puzzle to
+          a friend.
         </p>
       </header>
 
@@ -52,13 +52,11 @@ export function Home() {
       </div>
 
       <section className="how-it-works">
-        <h2 className="section-title">How it works</h2>
+        <h2 className="section-title">How to play</h2>
         <ol className="how-list">
-          <li>Create four categories of four words each.</li>
-          <li>Get a shareable URL with the puzzle masked inside.</li>
-          <li>
-            Friend opens the link, finds the groups, and has four mistakes.
-          </li>
+          <li>Find groups of four items that share something in common.</li>
+          <li>Select four items and tap Submit to check if they match.</li>
+          <li>Find all four groups before you run out of mistakes.</li>
         </ol>
       </section>
     </div>
